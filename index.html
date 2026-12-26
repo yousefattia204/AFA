@@ -279,6 +279,13 @@
   .t.ar, .rates td.ar { color: #c2410c; background: var(--note-bg); }
   .rates td.cr, .rates td.hr, .rates td.ar { font-weight: 800; }
   @media (max-width: 640px) { .rates th, .rates td { padding: 9px 6px; overflow-wrap: anywhere; } .rates th { font-size: 14px; } }
+
+  table.rates { border-radius: 0; overflow: visible; border: 2px solid var(--line-dark); }
+  .rates th, .rates td { border: 2px solid var(--line-dark); }
+  .rates th { color: var(--tx); }
+  .rates tr:nth-child(even) td:first-child, .rates tr td:first-child { background: var(--card); }
+  p:has(.t.hr) .t { border-radius: 999px; padding: 8px 16px; margin: 0 8px 10px 0; }
+  table.rates th { background: #121a2b; color: #ffffff; }
 </style>
 </head>
 <body>
